@@ -13,6 +13,7 @@ body {
 }
 
 .conAqsat {
+  width: 100%;
   background-color: #22559995;
   border: 2px solid #225599;
   display: flex;
