@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: content-box;
+}
+
+body {
+  height: 100vh;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.conAqsat {
+  background-color: #22559995;
+  border: 2px solid #225599;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 20px 10px;
+  border-radius: 20px;
+}
+
+.titAqsat {
+  text-align: center;
+}
+
+.inpAqsat {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.conAmount , .conBatch {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#amount , #batch {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: dotted 2px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+input {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  font-size: 18px;
+}
+
+input::placeholder {
+  color: #383943E3;
+}
+
+.conMonths {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+}
+
+.btnAqsat {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  background-color: #000;
+}
+
+#btnCalc {
+  font-size: 17px;
+  padding: 5px 20px;
+  border-radius: 20px;
+  border: none;
+  color: #fff;
+}
+
+#btnCalc.clickBtn {
+  transform: scale(0.9);
+}
+
+.imarge {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 100%;
+  z-index: 10;
+  backdrop-filter: blur(10px);
+}
+
+.alert {
+  background-color: #225599;
+  position: fixed;
+  z-index: 11;
+  right: 50%;
+  transform: translateX(50%);
+  top: 200px;
+  width: 80%;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  color: #fff;
+  border-radius: 20px;
+  transition: 0.9s;
+}
+
+.none {
+  opacity: 0;
+  z-index: -1;
+}
+
+.drop {
+  top: -300px;
+}
+
+.true {
+  color: #006622;
+  border-color: #006622;
+}
+
+.false {
+  color: #662200;
+  border-color: #662200;
+}
