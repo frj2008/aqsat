@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title>aqsat_1.0.0</title>
+    <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body dir='rtl'>
+    <div class="conAqsat">
+      <div class='titAqsat'>
+        <h2>a<span>Q</span>sat</h2>
+        <p>تطبيق أقساط، يوفر لك حساب لمدة القسط بناء على الدفعة الشهرية وإجمالي المبلغ.</p>
+      </div>
+      <div class="inpAqsat">
+        <div class="conAmount">
+          <h3>إجمالي المبلغ</h3>
+          <div id="amount">
+            <input type="number"
+            placeholder="أكتب المبلغ">
+            <span class="material-symbols-outlined">paid</span>
+          </div>
+        </div>
+        <div class="conBatch">
+          <h3>الدفعة الشهرية</h3>
+          <div id="batch">
+            <input type="number"
+            placeholder="أكتب الدفعة">
+            <span class="material-symbols-outlined">select_all</span>
+          </div>
+        </div>
+      </div>
+      <div class="conMonths">
+        <p>عدد الأشهر:</p>
+        <p id="pMonth" class="none"></p>
+      </div>
+      <div class="btnAqsat">
+        <button id="btnCalc">حساب عدد الأشهر</button>
+      </div>
+      <div class="imarge none">
+        <div class="alert drop">
+          <h3>تنبيه مهم!</h3>
+          <p>هذا البرنامج يحسب عدد أشهر الأقساط بناء على أجمالي مبلغ القسط إلى جانب دفعة القسط الشهرية بشكل مباشر
+وهذا لا يعني أن عدد الأشهر مبني على القسط، حيث أن هذا البرنامج يحسب أنواع القسط العادية وليس تلك التي تحتوي على فائدة، أو دفعة أولية، أو خصومات، وإلخ...</p>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
